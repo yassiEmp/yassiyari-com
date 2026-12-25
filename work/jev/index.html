@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="/favicon.svg">
+<title>Jev · Yassi Yari</title>
+<meta name="description" content="Jev drives a real iPhone from a cloud machine, with no Mac and no jailbreak. Benchmarks, what made it 2.6× faster, and what's next.">
+</head><body><main class="wrap case">
+<a class="back" href="/">← Yassi Yari</a>
+<p class="eyebrow">AI agent · 2026</p>
+<h1>Jev: an AI agent that uses a real iPhone</h1>
+<p class="lede">Agents can use a browser. Almost none can use your phone, where most of your life is. Jev drives a real iPhone from a cloud machine: it reads the screen, taps, types and opens apps. No Mac, no jailbreak.</p>
+
+<div class="nums" style="margin-top:28px">
+  <div class="num"><b class="a">2.6×</b><span>faster on the same 5-step task: 65.8&nbsp;s down to 25.4&nbsp;s</span></div>
+  <div class="num"><b>50–68×</b><span>less data per task: 33.7 MB down to about 0.5 MB</span></div>
+  <div class="num"><b>0.05–0.3&nbsp;s</b><span>per tap on the phone</span></div>
+  <div class="num"><b>7.1&nbsp;s</b><span>to recover on its own after the bridge was killed mid-run</span></div>
+</div>
+
+<h2>How it works</h2>
+<p>The iPhone is paired once. After that, a small bridge on a cloud machine talks to it over the network and exposes simple tools to any agent: look at the screen, tap this, type that, open this app. It started as a fork of an open-source iPhone tool and grew into its own system, with self-healing when the connection drops and checks so a tap never fires twice.</p>
+
+<h2>Measuring it honestly</h2>
+<p>I ran the same tasks shown in competitor demos on my own iPhone 11 and timed every step: a calculator task, typing into ChatGPT, liking a post on Instagram, searching on TikTok. All of them passed. Then I published where the seconds actually go.</p>
+<figure><a href="https://jev-benchmark.pages.dev/"><img src="/img/jev-bench.jpg" alt="Jev benchmark page" loading="lazy"></a><figcaption>The public benchmark, with the results, failures and fix list. <a href="https://jev-benchmark.pages.dev/">Read it ↗</a></figcaption></figure>
+<p>The finding: about 80% of every step is the phone building its screen read. The network is only 5 to 20%. So the next speed jump has to happen on the phone itself, not in the cloud.</p>
+
+<h2>What made it faster</h2>
+<ul class="plain">
+  <li><b>Plan once, run many:</b> the agent now plans a whole task in one call instead of pausing to think between every step. That's the 65.8&nbsp;s to 25.4&nbsp;s jump.</li>
+  <li><b>Stop streaming video:</b> the phone's screen stream was left running. Switching to an input-only session cut data 50 to 68 times.</li>
+  <li><b>Heal, don't crash:</b> a dead channel or two hung reads restart the bridge automatically.</li>
+</ul>
+
+<h2>What's next</h2>
+<p>Jev is still slower per step than tools that run directly on the device. The fix is an on-device runner, roughly 5 to 10 times faster per step. That's the hard part, and the next thing I'm building.</p>
+
+<footer><a href="/">Home</a><a href="/work/driving-school/">Next: A driving school, end to end →</a></footer>
+</main></body></html>

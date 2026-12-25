@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="/favicon.svg">
+<title>Build log, Dec 18–24 2026 · Yassi Yari</title>
+<meta name="description" content="What I shipped in one week: a site redesign, a signed contract, a 2.6× faster iPhone agent and a content system with 110 pieces.">
+</head><body><main class="wrap case">
+<a class="back" href="/">← Yassi Yari</a>
+<p class="eyebrow">Build log</p>
+<h1>Dec 18 – 24, 2026</h1>
+<p class="lede">One week, mostly from a phone. What shipped, what broke, and what I learned.</p>
+
+<div class="day"><p class="d">Fri · Dec 18</p><h3>Redesign live, then a full SEO audit</h3><ul>
+<li>Shipped the lead site redesign across every page: new homepage, new quiz, new local pages, desktop layout.</li>
+<li>Audited all pages for Google before and after. Found the sitemap listed 37 pages out of 43, and fixed it.</li>
+<li>Studied the Google results for 6 low-competition searches and wrote a brief for each page.</li>
+<li>A real lead came in through the new quiz, from a partner link, before any ads.</li>
+</ul></div>
+
+<div class="day"><p class="d">Sat · Dec 19</p><h3>Second contract signed</h3><ul>
+<li>The driving school signed for SEO and a site redesign. I wrote the quote around outcomes, not a list of tasks, plus the contract.</li>
+</ul></div>
+
+<div class="day"><p class="d">Sun · Dec 20</p><h3>A brand, a site and an app, with no computer</h3><ul>
+<li>A full brand identity for the school, built on a study of 12 competitors and thousands of reviews.</li>
+<li>Tested the lead site with simulated buyers and fixed what blocked them.</li>
+<li>Shipped a faster build of a client's iPhone app to TestFlight.</li>
+<li>Published two studies: <a href="https://recsys-continual-learning.pages.dev">how TikTok picks your videos</a> and <a href="https://video-ai-margins.vercel.app">what AI video apps really earn</a>.</li>
+</ul></div>
+
+<div class="day"><p class="d">Mon · Dec 21</p><h3>Fixing an AI image the hard way</h3><ul>
+<li>The site's hero car looked AI-made. I wrote a small C++ renderer to draw a car at true scale and the right angle, then used it as a guide to redraw only the broken parts.</li>
+<li>Switched the funnel to a new plan page and tracked every step, with a drop-off dashboard.</li>
+</ul></div>
+
+<div class="day"><p class="d">Tue · Dec 22</p><h3>2.6× faster iPhone agent</h3><ul>
+<li>Jev now plans a whole task in one call. The same 5-step task went from 65.8&nbsp;s to 25.4&nbsp;s. <a href="/work/jev/">More on Jev</a></li>
+<li>Planned a proper sending setup for cold email instead of using a personal inbox.</li>
+</ul></div>
+
+<div class="day"><p class="d">Wed · Dec 23</p><h3>A content machine in one day</h3><ul>
+<li>Set up 10 brand accounts across Instagram, TikTok, X, YouTube, Pinterest, Medium and more.</li>
+<li>Built a swipe board to review content: right to approve, left to reject, up to edit, voice note to comment. Nothing goes out without a swipe.</li>
+<li>Found a recipe for AI presenter videos that doesn't look fake, after rejecting three tools that did.</li>
+<li>Built an Android agent that reads posts, watches the video and writes a useful comment. It learned from 163 real replies.</li>
+</ul></div>
+
+<div class="day"><p class="d">Thu · Dec 24</p><h3>Why my content wasn't working</h3><ul>
+<li>I was giving the answer too early. New rule for every post: the hook asks a question, the middle holds the answer back, and the end truly answers it. Rewrote 42 pieces in one evening.</li>
+<li>Video scripts kept drifting. The cause: they were built from data, not from the question. Now I write the question and the answer in one sentence each, then the script as one spoken paragraph where every line leads to the next.</li>
+<li>Screen recordings looked stretched. A phone-shaped capture was being forced into 9:16, 22% too wide. Now pages are captured at exactly 9:16 and never rescaled.</li>
+<li>AI video tip: the model makes a new voice for every clip, so lots of short clips means the voice drifts. Use fewer, longer clips, each starting from the last frame of the one before.</li>
+<li>One board now tracks 110 pieces of content across 4 brands, from idea to posted.</li>
+</ul></div>
+
+<footer><a href="/">Home</a><a href="https://x.com/yassi_yari">Follow along on X</a></footer>
+</main></body></html>
